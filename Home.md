@@ -1,1 +1,2 @@
-Welcome to the GreenUtil wiki!
+Welcome to the GreenUtil wiki! Thanks!
+

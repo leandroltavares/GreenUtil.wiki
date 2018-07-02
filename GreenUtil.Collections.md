@@ -28,6 +28,5 @@ Static Methods
 | `Boolean` | Contains(this `IEnumerable<T>` source, `IEnumerable<T>` other) |  | 
 | `IEnumerable<TSource>` | DistinctBy(this `IEnumerable<TSource>` source, `Func<TSource, TKey>` keySelector) |  | 
 | `IEnumerable<T>` | Shuffle(this `IEnumerable<T>` source) |  | 
-| `String` | ToString(this `IEnumerable<T>` source, `String` separator = ,, `String` prefix = , `String` suffix = ) |  | 
 
 
